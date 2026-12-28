@@ -1,3 +1,6 @@
 # Dolby
 hal_client_domain(platform_app, hal_dms)
 hal_client_domain(platform_app_36, hal_dms)
+
+# Allow Dolby UI to read vendor audio properties
+get_prop(platform_app, vendor_audio_prop)
